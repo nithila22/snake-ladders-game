@@ -1,0 +1,47 @@
+{
+  "decisions": [
+    {
+      "agent": "product_manager",
+      "decision": "product_spec_created",
+      "rationale": "Play the classic board game online with friends or AI opponents.",
+      "data": {
+        "features": 7,
+        "user_stories": 7,
+        "must_have": [
+          "Game Engine",
+          "User Authentication & Profile",
+          "Online Multiplayer Matchmaking"
+        ]
+      }
+    },
+    {
+      "agent": "architect",
+      "decision": "architecture_created",
+      "rationale": "28 endpoints across 8 files",
+      "data": {
+        "endpoints": 28
+      }
+    },
+    {
+      "agent": "tech_lead",
+      "decision": "constraints_set",
+      "rationale": "The architecture broadly follows the FastAPI contract and includes most required resources, but critical gaps remain: missing admin\u2011only and WebSocket",
+      "data": {
+        "critical_issues": 2,
+        "auth_endpoints": 25,
+        "pagination_required": 5
+      }
+    },
+    {
+      "agent": "orchestrator",
+      "decision": "pipeline_complete",
+      "rationale": "V6 score: 61/100",
+      "data": {
+        "total_time": 108.53,
+        "can_export": false
+      }
+    }
+  ],
+  "conflicts": [],
+  "shared_context_keys": []
+}
